@@ -20,11 +20,11 @@ Where type is one of the following:
 * `style`
 * `test`
 
-And `category` can be anything of your choice. If you use a `type` not found in the list (but it still follows the same format of the message), it'll be grouped under `other`. We would only have to use this format on one commit prior to merging the feature branch to `DEVELOPMENT`.
+And `category` can be anything of your choice. If you use a `type` not found in the list (but it still follows the same format of the message), it'll be grouped under `other`. We would only have to use this format on one commit prior to merging the feature branch to `main`.
 
 ## Feature Branches
 
-Changelog commit messages shouldn't be used when developing off a feature branch. To ensure only one entry is in the changelog for the feature, a changelog commit message should be added when the feature branch is being merged into `DEVELOPMENT`.
+Changelog commit messages shouldn't be used when developing off a feature branch. To ensure only one entry is in the changelog for the feature, a changelog commit message should be added when the feature branch is being merged into `main`.
 
 ## Generate File
 
