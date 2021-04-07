@@ -11,4 +11,5 @@ You can reference this article for a more detailed guide and explanation. [How t
 The icon's name is the same as where it lives in `/static/icons`. 
 
 `/static/icons/2horpanel.svg` -> `2horpanel`
+
 `/static/icons/social/facebook.svg` -> `social/facebook`
